@@ -1,6 +1,6 @@
 //StudentName: FELIX OFFEI
 //Student ID: 22441193
-//Question 4: Encapsulation 
+//Question num 1: Encapsulation 
 
 # Question 1: Encapsulation (Mobile Money Wallet)
 
